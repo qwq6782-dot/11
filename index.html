@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zhenyi Lin's PROG 102 portfolio of five interactive projects and class assignments.">
+  <title>Zhenyi Lin — PROG 102 Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to selected work</a>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Zhenyi Lin, home"><span class="wordmark-mark">ZL</span><span>PROG 102<br><small>INTERACTIVE WORKS</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#work">Selected work</a>
+      <a href="#learning">What I practiced</a>
+      <a class="nav-cta" href="https://github.com/qwq6782-dot?tab=repositories" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A semester of making and learning</p>
+        <h1 id="hero-title">Ideas become<br><em>interactive.</em></h1>
+        <p class="hero-intro">I’m Zhenyi Lin. This portfolio brings together my semester project and four PROG 102 exercises, from small browser interactions to public issues that matter in everyday life.</p>
+        <a class="hero-link" href="#work">Explore the work <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+        <div class="art-sticker"><span>CODE</span><span>+</span><span>CARE</span></div>
+        <div class="art-caption">Five works<br>one semester</div>
+        <svg class="art-spark" viewBox="0 0 80 80"><path d="M40 0 47 31 77 15 56 40 80 48 50 51 63 79 40 58 21 80 29 52 0 60 23 40 2 22 32 31Z" fill="currentColor"/></svg>
+      </div>
+      <div class="hero-foot"><span>HTML / CSS / JAVASCRIPT</span><span>GLOBAL · SOCIAL · EVERYDAY</span></div>
+    </section>
+
+    <section id="work" class="work-section" aria-labelledby="work-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / SELECTED WORK</p><h2 id="work-heading">Five ways to make<br>an idea <em>click.</em></h2></div>
+        <p class="section-note">Each project includes a snapshot, a short account of the challenge, and a link to its working page and source.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All work <span>05</span></button>
+        <button class="filter-button" type="button" data-filter="semester" aria-pressed="false">Semester project <span>01</span></button>
+        <button class="filter-button" type="button" data-filter="assignment" aria-pressed="false">Class assignments <span>04</span></button>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <article class="project-card project-card-featured" data-kind="semester">
+          <a class="project-image" href="projects/womens-work/" aria-label="Open Women's Work in China project"><img src="assets/screenshots/womens-work.svg" alt="Preview image of the Women's Work in China interactive page"><span class="image-index">01 / 05</span><span class="image-open" aria-hidden="true">↗</span></a>
+          <div class="project-body">
+            <div class="card-topline"><span class="project-type">SEMESTER PROJECT</span><span class="project-year">PROG 102</span></div>
+            <h3>Women’s Work in China</h3>
+            <p class="project-summary">A short interactive page about paid work, unpaid care, and who gets time to rest.</p>
+            <div class="project-story"><p><strong>Challenge</strong> Explain an unequal, personal issue without implying every woman has the same experience.</p><p><strong>Approach</strong> I set a college-student audience, used research and photo credits, and added small prompts that let visitors think through the topic.</p></div>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Social issue</span></div>
+            <div class="card-links"><a href="projects/womens-work/">View project <span aria-hidden="true">↗</span></a><a href="projects/womens-work/#sources">Sources & credits <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-kind="assignment">
+          <a class="project-image" href="projects/image-subject-detection/" aria-label="Open Image Subject Detection project"><img src="assets/screenshots/image-subject-detection.svg" alt="Preview image of the Image Subject Detection upload and analysis interface"><span class="image-index">02 / 05</span><span class="image-open" aria-hidden="true">↗</span></a>
+          <div class="project-body">
+            <div class="card-topline"><span class="project-type">CLASS ASSIGNMENT</span><span class="project-year">AI IN THE BROWSER</span></div>
+            <h3>Image Subject Detection</h3>
+            <p class="project-summary">A browser demo that asks a vision model to identify the likely subject in an image.</p>
+            <div class="project-story"><p><strong>Challenge</strong> Keep the upload, model-loading, and result states understandable while classification runs asynchronously.</p><p><strong>Approach</strong> I added drag-and-drop, file checks, an image preview, and a ranked list of MobileNet predictions.</p></div>
+            <div class="tags"><span>JavaScript</span><span>TensorFlow.js</span><span>MobileNet</span></div>
+            <div class="card-links"><a href="projects/image-subject-detection/">View project <span aria-hidden="true">↗</span></a><a href="https://github.com/qwq6782-dot/Image-Subject-Detection" target="_blank" rel="noreferrer">Source repo <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-kind="assignment">
+          <a class="project-image" href="projects/plastic-actions/" aria-label="Open Small Changes, Less Plastic project"><img src="assets/screenshots/plastic-actions.jpg" alt="Browser screenshot of the published Small Changes, Less Plastic project"><span class="image-index">03 / 05</span><span class="image-open" aria-hidden="true">↗</span></a>
+          <div class="project-body">
+            <div class="card-topline"><span class="project-type">CLASS ASSIGNMENT</span><span class="project-year">INTERACTIVE STORY</span></div>
+            <h3>Small Changes, Less Plastic</h3>
+            <p class="project-summary">A plastic-pollution awareness page that turns a broad concern into one doable weekly action.</p>
+            <div class="project-story"><p><strong>Challenge</strong> Move from explaining the problem to giving visitors a simple next step.</p><p><strong>Approach</strong> An idea generator cycles through small actions, while a visit-only pledge counter responds to a visitor’s choice.</p></div>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Environment</span></div>
+            <div class="card-links"><a href="projects/plastic-actions/">View project <span aria-hidden="true">↗</span></a><a href="https://github.com/qwq6782-dot/zylin" target="_blank" rel="noreferrer">Source repo <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-kind="assignment">
+          <a class="project-image" href="projects/code-trivia/" aria-label="Open Code Trivia project"><img src="assets/screenshots/code-trivia.jpg" alt="Browser screenshot of the published Code Trivia project"><span class="image-index">04 / 05</span><span class="image-open" aria-hidden="true">↗</span></a>
+          <div class="project-body">
+            <div class="card-topline"><span class="project-type">CLASS ASSIGNMENT</span><span class="project-year">JQUERY INTERACTION</span></div>
+            <h3>Code Trivia</h3>
+            <p class="project-summary">Four bite-size questions about the history and language of computing.</p>
+            <div class="project-story"><p><strong>Challenge</strong> Pair each question with its own answer and reveal it without leaving the page.</p><p><strong>Approach</strong> jQuery hides answers when the page loads; clicking a question animates the answer directly below it.</p></div>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>jQuery</span></div>
+            <div class="card-links"><a href="projects/code-trivia/">View project <span aria-hidden="true">↗</span></a><a href="https://github.com/qwq6782-dot/jQueryzy" target="_blank" rel="noreferrer">Source repo <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+
+        <article class="project-card" data-kind="assignment">
+          <a class="project-image" href="projects/one-page-navigation/" aria-label="Open One-Page Navigation exercise"><img src="assets/screenshots/one-page-navigation.jpg" alt="Browser screenshot of the published One-Page Navigation exercise"><span class="image-index">05 / 05</span><span class="image-open" aria-hidden="true">↗</span></a>
+          <div class="project-body">
+            <div class="card-topline"><span class="project-type">CLASS ASSIGNMENT</span><span class="project-year">NAVIGATION EXERCISE</span></div>
+            <h3>One-Page Navigation</h3>
+            <p class="project-summary">A small exercise in switching between sections inside one document.</p>
+            <div class="project-story"><p><strong>Challenge</strong> Make three navigation choices feel like pages without reloading the browser.</p><p><strong>Approach</strong> Each button carries a target name; JavaScript updates the selected button and the matching section’s active state.</p><p class="source-note">This exercise and “Small Changes, Less Plastic” are both represented in the same zylin repository.</p></div>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>DOM</span></div>
+            <div class="card-links"><a href="projects/one-page-navigation/">View exercise <span aria-hidden="true">↗</span></a><a href="https://github.com/qwq6782-dot/zylin" target="_blank" rel="noreferrer">Source repo <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-status" id="filter-status" aria-live="polite">Showing all 5 works.</p>
+    </section>
+
+    <section id="learning" class="learning-section" aria-labelledby="learning-heading">
+      <div class="learning-number">02</div>
+      <div><p class="eyebrow">WHAT I PRACTICED</p><h2 id="learning-heading">Clear language.<br><em>Useful interaction.</em></h2></div>
+      <div class="learning-copy"><p>I practiced using accurate computing terms in project descriptions and reflections. I also used basic programming logic and syntax—events, arrays, conditions, DOM updates, and model results—to make pages respond to people.</p><p>Across the semester project and assignments, I tested how small interactions can help an audience explore a social, environmental, or technical idea.</p></div>
+      <div class="learning-ribbon"><span>NOTICE</span><span>UNDERSTAND</span><span>TRY</span><span>REFLECT</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark" href="#top"><span class="wordmark-mark">ZL</span><span>PROG 102<br><small>INTERACTIVE WORKS</small></span></a><p>Five works from one semester.<br>Built with care, curiosity, and code.</p><a class="back-top" href="#top">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
